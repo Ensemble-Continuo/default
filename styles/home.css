@@ -76,16 +76,18 @@
     content: "\2014\00a0";
 }
 
+/* The quote itself links to the review; it underlines on hover. */
 .hero__quote a,
 .hero__quote a:visited {
     color: #fff;
-    border-bottom: 1px solid rgba(255, 255, 255, 0.5);
     pointer-events: auto;
 }
 
 .hero__quote a:hover {
     color: #fff;
-    border-bottom-color: #fff;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
 }
 
 .sound-pill {
@@ -141,8 +143,7 @@
 
 .home-press a,
 .home-press a:visited {
-    color: #666;
-    border-bottom: 1px solid #bbb;
+    color: inherit;
 }
 
 /* Sections below the video. */
