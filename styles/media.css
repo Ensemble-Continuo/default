@@ -310,10 +310,23 @@
     font-style: italic;
 }
 
-.media-press cite,
-.media-press cite a {
+/* The quote itself links to the review; it underlines on hover. */
+.media-press blockquote a,
+.media-press blockquote a:visited {
+    color: inherit;
+}
+
+.media-press blockquote a:hover {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+}
+
+.media-press__source {
+    margin: 0;
     color: #666;
     font-size: 14px;
+    letter-spacing: 0.06em;
 }
 
 .media-press__links {

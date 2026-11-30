@@ -72,10 +72,9 @@ noWrapper: true
   </div>
 
   <div class="media-press">
-    <blockquote>&ldquo;It is rare to hear a performance of such artistry from a community choir.&rdquo;</blockquote>
-    <cite>Jens Ibsen,
-      <a href="https://www.sfcv.org/articles/review/amateur-singers-uncommon-ambition-ensemble-continuo-takes-frank-martin"
-        target="_blank" rel="noopener">San Francisco Classical Voice</a></cite>
+    <blockquote><a href="https://www.sfcv.org/articles/review/amateur-singers-uncommon-ambition-ensemble-continuo-takes-frank-martin"
+      target="_blank" rel="noopener">&ldquo;It is rare to hear a performance of such artistry from a community choir.&rdquo;</a></blockquote>
+    <p class="media-press__source">&mdash; <cite>San Francisco Classical Voice</cite>, June 2026</p>
     <div class="media-press__links">
       <a class="media-btn" href="/performances">Upcoming concerts</a>
       <a class="media-btn media-btn--ghost" href="https://www.youtube.com/@ensemblecontinuo468" target="_blank" rel="noopener">YouTube channel</a>
