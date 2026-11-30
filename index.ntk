@@ -52,12 +52,9 @@ noWrapper: true # Ensures video takes up remaining space with no padding
 {# The review quote sits under the name over the video; on phones there is no
    room there, so it is shown just below the video instead. #}
 {% set review %}
-<blockquote>&ldquo;It is rare to hear a performance of such artistry from a community choir.&rdquo;</blockquote>
-<figcaption>
-  Jens Ibsen,
-  <a href="https://www.sfcv.org/articles/review/amateur-singers-uncommon-ambition-ensemble-continuo-takes-frank-martin"
-    target="_blank" rel="noopener"><cite>San Francisco Classical Voice</cite></a>
-</figcaption>
+<blockquote><a href="https://www.sfcv.org/articles/review/amateur-singers-uncommon-ambition-ensemble-continuo-takes-frank-martin"
+  target="_blank" rel="noopener">&ldquo;It is rare to hear a performance of such artistry from a community choir.&rdquo;</a></blockquote>
+<figcaption><cite>San Francisco Classical Voice</cite>, June 2026</figcaption>
 {% endset %}
 
 {# The video fills the screen below the menu, with the choir's name over it.
